@@ -1,7 +1,7 @@
 # Features
-### UI Design
-* Latech red and Latech blue both used as primary and secondary colors throughout the application.
-* Navigation menu to move through the application.
+### UI Design/Navigation
+* La Tech red and La Tech blue both used as primary and secondary colors throughout the application.
+* Side bar navigation menu to move through the application.
 * Toolbar to describe current page to user.
 
 ### Create Events
@@ -32,15 +32,29 @@
 
 ### Create Events page
 * User can choose a date in the past
-* user can choose an end time before the start time
-* user must always choose an end time, even if one does not apply
+* User can choose an end time before the start time
+* User must always choose an end time, even if one does not apply
 * When both accordions are open at the same time, they stretch more than necessary. 
+* Inputs are not required.
 
 # Database
 
 # Authentication
 
 # Create Events
+### Basic Decisions
+* Subject line: Text input
+* Date line: date selection popup
+* Start and End line: time selection popup
+* Location line: Text input
+* Description line: Text input
+* Tags line: Accordion of checkboxes
+* Clubs line: Accordion of checkboxes
+
+Date and time are popups because it would lead to the least amount of confusion for the user. 
+Text input for subject, location, and description because those are the most varying aspects to creating events.
+Checkboxes for tags and clubs because they can choose multiples from a predetermined lists.
+
 
 # General Events Page: Display Events
 
