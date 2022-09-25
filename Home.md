@@ -9,7 +9,8 @@
 * User can review the event as a user may see it before submitting the event.
 
 ### Login System
-%% TODO STEVEN, give basic overview.
+* Allows users to log in to the application using their email and password. 
+* If the account isn't in the database already, they can sign up which will authenticate their address and allow them to enter the app. 
 
 ### Database
 %% TODO Robert, give basic overview
