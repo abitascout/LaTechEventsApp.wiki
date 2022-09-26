@@ -13,7 +13,8 @@
 * If the account isn't in the database already, they can sign up which will authenticate their address and allow them to enter the app. 
 
 ### Database
-*The database is broken into 4 collections - Events, Tags, Clubs, and Users - with users having a sub collection called favorites where users favorites events names are stored to call upon later.
+* The database is broken into 4 collections - Events, Tags, Clubs, and Users - with users having a sub collection called favorites where users favorites events names are stored to call upon later.
+* Each collection has documents within it which have Unique field names.
 
 ### Display Events
 %% TODO
