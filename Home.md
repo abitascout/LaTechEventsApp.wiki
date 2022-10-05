@@ -30,14 +30,7 @@
 
 # Known bugs
 ### Navigation
-* The button to open the side navigation menu currently does not work on the emulator. Needs tested on real phone.
-
-### Create Events page
-* User can choose a date in the past
-* User can choose an end time before the start time
-* User must always choose an end time, even if one does not apply
-* When both accordions are open at the same time, they stretch more than necessary. 
-* Inputs are not required.
+* The button to open the side navigation menu currently only works on some emulators.
 
 # Database
 
@@ -56,6 +49,11 @@
 Date and time are popups because it would lead to the least amount of confusion for the user. 
 Text input for subject, location, and description because those are the most varying aspects to creating events.
 Checkboxes for tags and clubs because they can choose multiples from a predetermined lists.
+
+All inputs except the tags and clubs are required. Subject and location have a limited number of characters they can have. When a user selects submit,
+they will get a message telling them what was not filled out correctly. 
+
+The review page displays information in the way the user would see it in the more information page. This is also the final chance to make any changes to an event. 
 
 
 # General Events Page: Display Events
