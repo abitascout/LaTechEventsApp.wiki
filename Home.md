@@ -34,10 +34,10 @@
 * Have to hook up the userId to the nave bar
 
 ### General Events Page: Display Events
-*Currently there is a bug which does not let the user go back to the general events page
+* Currently there is a bug which does not let the user go back to the general events page
 
 ### General Events Page: Search Events
-*The current club tag filter is not working as of right now will be fixed on next sprint.
+* The current club tag filter is not working as of right now will be fixed on next sprint.
 
 # Database
 
