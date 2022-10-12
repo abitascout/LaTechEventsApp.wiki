@@ -22,12 +22,6 @@
 ### Search Events
 * Can search events according to time, location, tags, and subject lines in general events page.
 
-### My Events
-* Can save events for quick access.
-
-### My Clubs
-%% TO DO
-
 # Known bugs
 ### Navigation
 * The button to open the side navigation menu currently only works on some emulators.
