@@ -81,8 +81,4 @@ they will get a message telling them what was not filled out correctly.
 The review page displays information in the way the user would see it in the more information page. This is also the final chance to make any changes to an event. 
 
 
- 
-
-# My Events Page
-
 
