@@ -52,7 +52,7 @@ If the email isn't in the database, you will receive an error message.
 You are able to go to the Sign Up page if you don't have an email registered in the database. 
 
 ### Sign Up
-*Email: Text input
+* Email: Text input
 * Password: Text input
 * Progress Bar
 * Sign Up Button
