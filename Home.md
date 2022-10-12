@@ -42,6 +42,30 @@
 # Database
 
 # Authentication
+### Login
+* Email: Text input
+* Password: Text input
+* Progress Bar
+
+When an email address and password is entered, a progress bar will show up and will log in the user into the application.
+If the email isn't in the database, you will receive an error message. 
+You are able to go to the Sign Up page if you don't have an email registered in the database. 
+
+### Sign Up
+*Email: Text input
+* Password: Text input
+* Progress Bar
+* Sign Up Button
+
+This will authenticate the Email and Password and store them into the database. 
+There will be a progress bar to show the user that the app is working and creating the user
+After the user is created, an email will be sent to the user email to verify the user. 
+The user will then be sent back to log in page to properly log in to the app. 
+
+### Splash Screen
+
+The splash screen will take the current user, if they are logged in they will immediately taken to the general events.
+If the user isn't logged in, they will be taken to the Login Page.
 
 # Create Events
 ### Basic Decisions
