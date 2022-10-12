@@ -33,6 +33,11 @@
 * The button to open the side navigation menu currently only works on some emulators.
 * Have to hook up the userId to the nave bar
 
+### General Events Page: Display Events
+*Currently there is a bug which does not let the user go back to the general events page
+
+### General Events Page: Search Events
+*The current club tag filter is not working as of right now will be fixed on next sprint.
 
 # Database
 
@@ -58,11 +63,7 @@ they will get a message telling them what was not filled out correctly.
 The review page displays information in the way the user would see it in the more information page. This is also the final chance to make any changes to an event. 
 
 
-# General Events Page: Display Events
-Currently there is a bug which does not let the user go back to the general events page
-
-# General Events Page: Search Events
-The current club tag filter is not working as of right now will be fixed on next sprint. 
+ 
 
 # My Events Page
 
