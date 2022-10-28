@@ -35,9 +35,9 @@
 
 # Database
 ### Google Firestore
-* A non-sql database that stores our info using a system of collections and documents
-** Collections are similar to folders in a file system that can hold the stored data aka documents
-** Documents store key values for events, clubs, users and tags in our app.
+* A non-sql database that stores our info using a system of collections and documents.
+* Collections are similar to folders in a file system that can hold the stored data aka documents.
+* Documents store key values for events, clubs, users and tags in our app.
 When an event is created in the app it is pushed to the database with key values into a document that is give a random and unique document id.
  
 
