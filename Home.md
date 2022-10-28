@@ -20,18 +20,19 @@
 * The Display Events and Search events are on the same page. For the Display events users can see the highlights of the event (the name, start time, and location). Each event is clickable to see a more in detailed description of each event.
 
 ### Search Events
-* Can search events according to time, location, tags, and subject lines in general events page.
+* Can search events according to subject lines in general events page and filter by tags to see certain content.
+
+### More Info Page:
+*A detailed description of an event that was clicked on in general events.
+*This is the time, start date, end date, name of event, tags, what clubs are sponsoring it, and location.
 
 # Known bugs
 ### Navigation
 * The button to open the side navigation menu currently only works on some emulators.
 * Have to hook up the userId to the nave bar
 
-### General Events Page: Display Events
-* Currently there is a bug which does not let the user go back to the general events page
+### General Events Page:
 
-### General Events Page: Search Events
-* The current club tag filter is not working as of right now will be fixed on next sprint.
 
 # Database
 
