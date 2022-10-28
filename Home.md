@@ -88,7 +88,7 @@ The review page displays information in the way the user would see it in the mor
 
 
 
-#General Events
+# General Events
 ### Basic Decisions
 * Search Bar
 * Filters
