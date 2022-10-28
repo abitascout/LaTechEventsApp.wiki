@@ -23,8 +23,8 @@
 * Can search events according to subject lines in general events page and filter by tags to see certain content.
 
 ### More Info Page:
-*A detailed description of an event that was clicked on in general events.
-*This is the time, start date, end date, name of event, tags, what clubs are sponsoring it, and location.
+* A detailed description of an event that was clicked on in general events.
+* This is the time, start date, end date, name of event, tags, what clubs are sponsoring it, and location.
 
 # Known bugs
 ### Navigation
@@ -87,4 +87,17 @@ they will get a message telling them what was not filled out correctly.
 The review page displays information in the way the user would see it in the more information page. This is also the final chance to make any changes to an event. 
 
 
+
+#General Events
+### Basic Decisions
+* Search Bar
+* Filters
+* Swiper Refresh
+* Recycler View of Events
+* Clickable events
+
+The Search Bar currently searches by title name only, but it works in tandem with the filter buttons so it will only search in what you filter.
+The Swiper Refresh is a swipe down refresh to make sure you have the most recent events in the app.
+The Recycler View of Events is a way to display all the events that are pulled from the data base.
+The Clickable events is a process that makes the events in the recycler view clickable and sends you to the more information page of that event.
 
